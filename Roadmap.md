@@ -2,7 +2,7 @@
 
 ## Workflow
 
-* Code found in `next branch: https://github.com/Travix-International/frint/tree/next
+* Code found in `next` branch: https://github.com/Travix-International/frint/tree/next
 * Send a PR against the `next` branch
 
 Once everything is done and complete, one of the core maintainers would take the responsibility of creating a new PR from `next` branch to `master`. Direct non-PR consecutive commits by any single author can be squashed together, and ultimately the whole branch can be 'rebase merged' keeping reference of all individual contributors intact.
