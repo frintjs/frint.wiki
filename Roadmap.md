@@ -1,1 +1,64 @@
-(To be filled in later today)
+# v1.0
+
+## Workflow
+
+* Code found in `next branch: https://github.com/Travix-International/frint/tree/next
+* Send a PR against the `next` branch
+
+Once everything is done and complete, one of the core maintainers would take the responsibility of creating a new PR from `next` branch to `master`. Direct non-PR consecutive commits by any single author can be squashed together, and ultimately the whole branch can be 'rebase merged' keeping reference of all individual contributors intact.
+
+## Features and changes
+
+Kitchensink refers to the example in `examples/kitchensink` directory in the repository.
+
+### App
+
+* [x] Everything (component/services/store/etc) defined as providers (`kithensink/core/app/index.js`)
+  * [x] Providers can be cascaded to Widgets from Core Apps
+  * [x] Providers can be cascaded from Core App AND scoped by Widgets
+  * [x] Providers can have dependencies in the form of other Providers (see `store`)
+* [x] Register widgets by their classes, not instances (`kitchensink/widget-counter/index.js`)
+* [x] Ordering or Widgets by their weight (`kitchensink/widget-counter/index.js`)
+  * [ ] Give weights to Widgets per Region
+* [x] Multi-instance widgets need `reuse` key set to false while registering (`kitchensink/widget-reversed/index.js`)
+  * [ ] Change the key from `reuse` to `multi` (or some better name) instead
+
+### Region
+
+* [x] Multiple Region components with the same `name` can be mounted (`kitchensink/core/components/Root.js`)
+* [x] Regions can pass data via props (`kitchensink/core/components/Root.js`)
+* [x] Widgets can access Region's data via `RegionService`
+  * See `RegionService` being implemented as a provider in `kitchensink/widget-counter/app/index.js`
+  * See `region` service being consumed in `kitchensink/widget-counter/components/Root.js`
+
+### Component
+
+* [x] New `observe` decorator for streaming props to Component via an Observable (`kitchensink/widget-counter/components/Root.js`)
+* [x] New `streamProps` helper function to help non-RxJS users (`kitchensink/widget-counter/components/Root.js`)
+
+## Examples
+
+Goal is to use `examples/kitchensink` as our playground for the new features. If you think you can extend any existing code inside it to cover some use case, or even add a whole new widget in the example to demonstrate your needs, send a PR.
+
+* [x] **Kitchensink**: Example demonstrating new APIs
+  * [x] **Core**: The Core App defining `main` and `sidebar` Regions
+  * [x] **Counter**: Increment/Decrement counter values, and share state bi-directionally with Color
+  * [x] **Color**: Change color values, and share state bi-directionally with Counter
+  * [x] **Todos**: List of todo items, with scoped nested `<Region />` for each todo item
+  * [x] **Reversed**: Multi-instance widget mounting itself in each nested Region in todo items
+
+## Backwards compatibility
+
+* [ ] `createApp`
+* [ ] `mapToProps`
+* [ ] `createService`
+* [ ] `createFactory`
+
+and,
+
+* [ ] Figure out which parts broke by `next` branch
+
+## Docs
+
+* [ ] Write docs for each new introduced methods/functions/etc
+* [ ] Write migration guide
