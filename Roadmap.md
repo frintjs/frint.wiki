@@ -32,7 +32,6 @@ Kitchensink refers to the example in `examples/kitchensink` directory in the rep
 * [x] Ordering or Widgets by their weight (`kitchensink/widget-counter/index.js`)
   * [ ] Give weights to Widgets per Region
 * [x] Multi-instance widgets need `reuse` key set to false while registering (`kitchensink/widget-reversed/index.js`)
-  * [ ] Change the key from `reuse` to `multi` (or some better name) instead
 
 ### Region
 
