@@ -3,7 +3,18 @@
 ## Workflow
 
 * Code found in `next` branch: https://github.com/Travix-International/frint/tree/next
-* Send a PR against the `next` branch
+* Project's board: https://github.com/Travix-International/frint/projects/1
+
+As a contributor, we would be sending PRs against the `next` branch. The board would contain information about the tasks being done at the moment and by whom for total visibility.
+
+The columns in the board:
+
+* **Spec**: Cards about things that may or may not be done, including ideas
+* **TODO**: Cards that should be done to reach v1.0 release
+* **In Progress**: Cards that are in progress (body's footer should include the assigned person's name)
+* **Done**: Cards that are complete
+
+### Final release
 
 Once everything is done and complete, one of the core maintainers would take the responsibility of creating a new PR from `next` branch to `master`. Direct non-PR consecutive commits by any single author can be squashed together, and ultimately the whole branch can be 'rebase merged' keeping reference of all individual contributors intact.
 
