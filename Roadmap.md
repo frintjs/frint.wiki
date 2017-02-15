@@ -29,9 +29,8 @@ Kitchensink refers to the example in `examples/kitchensink` directory in the rep
   * [x] Providers can be cascaded from Core App AND scoped by Widgets
   * [x] Providers can have dependencies in the form of other Providers (see `store`)
 * [x] Register widgets by their classes, not instances (`kitchensink/widget-counter/index.js`)
-* [x] Ordering or Widgets by their weight (`kitchensink/widget-counter/index.js`)
-  * [ ] Give weights to Widgets per Region
-* [x] Multi-instance widgets need `reuse` key set to false while registering (`kitchensink/widget-reversed/index.js`)
+* [x] Ordering of Widgets by their weight (`kitchensink/widget-counter/index.js`)
+* [x] Multi-instance widgets need `multi` key set to true while registering (`kitchensink/widget-reversed/index.js`)
 
 ### Region
 
