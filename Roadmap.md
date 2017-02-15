@@ -93,6 +93,10 @@ Dropped:
 * `observeWidgets()`
 * `observeWidgets$()`
 
+### `mapToProps`
+
+Deprecated altogether.
+
 ## Docs
 
 * [ ] Write docs for each new introduced methods/functions/etc
