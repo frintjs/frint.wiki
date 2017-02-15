@@ -85,6 +85,7 @@ Deprecated `App` instance methods:
 * `setRegion()`
 * `setRegions()`
 * `getWidgets()`
+* `readStateFrom()`
 
 Dropped:
 
