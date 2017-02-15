@@ -58,14 +58,39 @@ Goal is to use `examples/kitchensink` as our playground for the new features. If
 
 ## Backwards compatibility
 
-* [ ] `createApp`
-* [ ] `mapToProps`
-* [ ] `createService`
-* [ ] `createFactory`
+Deprecated means they will still work, but you shouldn't use them and migrate your code to latest/better APIs instead. And you will also get warnings every time they are run.
 
-and,
+### `createApp(options)`
 
-* [ ] Figure out which parts broke by `next` branch
+Deprecated from `options`:
+
+* `component`
+* `services`
+* `factories`
+* `models`
+* `reducer`, `initialState`, `enableLogger`, (and `store`)
+
+All of them moved to `providers`.
+
+### `App`
+
+Deprecated `App` instance methods:
+
+* `getState$()`
+* `render()`
+* `getStore()`
+* `getModel()`
+* `getService()`
+* `getFactory()`
+* `setRegion()`
+* `setRegions()`
+* `getWidgets()`
+
+Dropped:
+
+* `createStore()`
+* `observeWidgets()`
+* `observeWidgets$()`
 
 ## Docs
 
