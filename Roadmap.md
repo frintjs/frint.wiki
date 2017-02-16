@@ -45,6 +45,18 @@ Kitchensink refers to the example in `examples/kitchensink` directory in the rep
 * [x] New `observe` decorator for streaming props to Component via an Observable (`kitchensink/widget-counter/components/Root.js`)
 * [x] New `streamProps` helper function to help non-RxJS users (`kitchensink/widget-counter/components/Root.js`)
 
+### Modular composition (of the library)
+
+Internally, everything is a part of some plugin. The code base has been broken down into these plugins:
+
+* `core`
+* `model`
+* `store`
+* `react`
+* and `compat` for backwards compatibility code
+
+And not to mention, this approach also opens up the possibility of third party plugins extending Frint with more features.
+
 ## Examples
 
 Goal is to use `examples/kitchensink` as our playground for the new features. If you think you can extend any existing code inside it to cover some use case, or even add a whole new widget in the example to demonstrate your needs, send a PR.
