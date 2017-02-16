@@ -77,6 +77,7 @@ All of them moved to `providers`.
 Deprecated `App` instance methods:
 
 * `getState$()`
+* `dispatch()`
 * `render()`
 * `getStore()`
 * `getModel()`
