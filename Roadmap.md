@@ -4,6 +4,8 @@
 
 * Code found in `next` branch: https://github.com/Travix-International/frint/tree/next
 * Project's board: https://github.com/Travix-International/frint/projects/1
+* API docs: https://github.com/Travix-International/frint/tree/next/src#frint
+* Migration guide: https://github.com/Travix-International/frint/blob/next/src/MIGRATION.md
 
 As a contributor, we would be sending PRs against the `next` branch. The board would contain information about the tasks being done at the moment and by whom for total visibility.
 
@@ -113,4 +115,4 @@ Deprecated altogether.
 ## Docs
 
 * [ ] Write docs for each new introduced methods/functions/etc
-* [ ] Write migration guide
+* [x] Write migration guide
