@@ -1,6 +1,11 @@
 # v1.x (next minor version)
 
-TBA.
+## Packages
+
+Confirmed:
+
+* [ ] `frint-router`: History API layer to be used as providers, for SPA
+* [ ] `frint-router-react`: React components for router
 
 # v1.0
 
