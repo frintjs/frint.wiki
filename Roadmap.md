@@ -1,11 +1,13 @@
-# Next
-
-## Packages
+## Upcoming packages
 
 Confirmed:
 
 * [ ] `frint-router`: History API layer to be used as providers, for SPA
 * [ ] `frint-router-react`: React components for router
+
+Under consideration:
+
+* [ ] `frint-data`: Models and Collections based data structure with Schema and Validation support
 
 ---
 
