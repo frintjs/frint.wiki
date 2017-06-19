@@ -13,12 +13,12 @@ Under consideration:
 
 # v2.0
 
-* Status: not released yet
-* Release: n/a
+* Status: released
+* Release: https://github.com/Travix-International/frint/releases/tag/v2.0.0
 
 Tasks:
 
-* [ ] Upgrade to latest React v15.5+ (PR #213)
+* [x] Upgrade to latest React v15.5+ (PR #213)
 
 # v1.0
 
