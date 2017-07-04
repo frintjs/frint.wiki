@@ -1,9 +1,9 @@
 ## Upcoming packages
 
-Confirmed:
+Under development:
 
-* [ ] `frint-router`: History API layer to be used as providers, for SPA
-* [ ] `frint-router-react`: React components for router
+* [ ] `frint-router`: History API layer to be used as providers, for SPA ([see branch](https://github.com/Travix-International/frint/compare/router?expand=1))
+* [ ] `frint-router-react`: React components for router ([see branch](https://github.com/Travix-International/frint/compare/router?expand=1))
 
 Under consideration:
 
