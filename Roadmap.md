@@ -7,7 +7,7 @@ Under development:
 
 Under consideration:
 
-* [ ] `frint-data`: Models and Collections based data structure with Schema and Validation support
+* [ ] `frint-data`: Models and Collections based data structure with Schema and Validation support (if it happens, `frint-model` will be dropped)
 
 ---
 
