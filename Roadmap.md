@@ -1,6 +1,10 @@
-## Upcoming packages
+## Upcoming
 
-Under consideration:
+Confirmed features:
+
+* [ ] `frint-store`: Epics (see #242)
+
+Packages under consideration:
 
 * [ ] `frint-data`: Models and Collections based data structure with Schema and Validation support (if it happens, `frint-model` will be dropped)
 * [ ] `frint-intl`: for localization needs
