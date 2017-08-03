@@ -2,7 +2,7 @@
 
 Confirmed features:
 
-* [ ] `frint-store`: Epics (see #242)
+* [ ] `frint-store`: Epics (see [#242](https://github.com/Travix-International/frint/issues/242))
 
 Packages under consideration:
 
