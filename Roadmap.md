@@ -6,7 +6,7 @@ Confirmed features:
 
 Packages under consideration:
 
-* [ ] `frint-data`: Models and Collections based data structure with Schema and Validation support (if it happens, `frint-model` will be dropped) ([spec proposal](https://github.com/Travix-International/frint/issues/257))
+* [ ] `frint-data` and `frint-data-validation`: Models and Collections based data structure with Schema and Validation support (if it happens, `frint-model` will be dropped) ([spec proposal](https://github.com/Travix-International/frint/issues/257))
 * [ ] `frint-intl`: for localization needs
 
 ---
