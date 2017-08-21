@@ -11,6 +11,15 @@ Packages under consideration:
 
 ---
 
+# v3.0
+
+* Status: not released yet
+* Release: n/a
+
+Tasks: 
+
+* [ ] Drop features from `frint-compat` for supporting backwards compatibility of v0.x users (see [#267](https://github.com/Travix-International/frint/pull/267))
+
 # v2.0
 
 * Status: released
