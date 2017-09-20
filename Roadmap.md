@@ -1,13 +1,14 @@
 ## Upcoming
 
-Confirmed features:
+In progress:
 
-* [ ] `frint-store`: Epics (see [#242](https://github.com/Travix-International/frint/issues/242))
+* `frint-data`: Reactive Models and Collections based data structure with Schema ([spec proposal](https://github.com/Travix-International/frint/issues/257))
+([see branch](https://github.com/Travix-International/frint/tree/frint-data))
 
 Packages under consideration:
 
-* [ ] `frint-data` and `frint-data-validation`: Models and Collections based data structure with Schema and Validation support (if it happens, `frint-model` will be dropped) ([spec proposal](https://github.com/Travix-International/frint/issues/257))
-* [ ] `frint-intl`: for localization needs
+* `frint-data-validation`: Validation support for `frint-data` models ([mentioned in this proposal](https://github.com/Travix-International/frint/issues/257))
+* `frint-intl`: for localization needs
 
 ---
 
