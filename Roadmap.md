@@ -7,7 +7,7 @@ In progress:
 
 Packages under consideration:
 
-* `frint-data-validation`: Validation support for `frint-data` models ([mentioned in this proposal](https://github.com/Travix-International/frint/issues/257))
+* `frint-data-validation`: Validation support for `frint-data` models ([mentioned in this proposal](https://github.com/Travix-International/frint/issues/257)) (full spec will be made available as a proposal soon)
 * `frint-intl`: for localization needs
 
 ---
