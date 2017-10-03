@@ -5,6 +5,10 @@ Packages under consideration:
 * `frint-data-validation`: Validation support for `frint-data` models ([spec](https://github.com/Travix-International/frint/issues/311))
 * `frint-intl`: for localization needs
 
+Others:
+
+* Use [lettable operators](https://github.com/ReactiveX/rxjs/blob/master/doc/lettable-operators.md) when RxJS v5.5 is released
+
 ---
 
 # v3.0
