@@ -4,13 +4,17 @@ Packages under consideration:
 
 * `frint-data-validation`: Validation support for `frint-data` models ([spec](https://github.com/Travix-International/frint/issues/311))
 * `frint-intl`: for localization needs
-* `frint-react-native`: React Native integration ([spec](https://github.com/Travix-International/frint/issues/333))
-
-Others:
-
-* Use [lettable operators](https://github.com/ReactiveX/rxjs/blob/master/doc/lettable-operators.md) when RxJS v5.5 is released
 
 ---
+
+# v4.0
+
+* Status: not released yet
+* Release: n/a
+
+Tasks:
+
+* [ ] Upgrade to use RxJS v5.5+ for using [lettable operators](https://github.com/ReactiveX/rxjs/blob/master/doc/lettable-operators.md) (see [#350](https://github.com/Travix-International/frint/pull/350))
 
 # v3.0
 
