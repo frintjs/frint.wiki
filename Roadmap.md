@@ -9,12 +9,12 @@ Packages under consideration:
 
 # v4.0
 
-* Status: not released yet
-* Release: n/a
+* Status: Released
+* Release: https://github.com/Travix-International/frint/releases/tag/v4.0.0
 
 Tasks:
 
-* [ ] Upgrade to use RxJS v5.5+ for using [lettable operators](https://github.com/ReactiveX/rxjs/blob/master/doc/lettable-operators.md) (see [#350](https://github.com/Travix-International/frint/pull/350))
+* [x] Upgrade to use RxJS v5.5+ for using [lettable operators](https://github.com/ReactiveX/rxjs/blob/master/doc/lettable-operators.md) (see [#350](https://github.com/Travix-International/frint/pull/350))
 
 # v3.0
 
