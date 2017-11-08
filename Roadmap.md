@@ -7,9 +7,16 @@ Packages under consideration:
 
 ---
 
+# v5.0
+
+* Status: not released yet
+
+Tasks:
+
+* [ ] Make `frint-data` collections immutable by default ([#361](https://github.com/frintjs/frint/pull/361))
+
 # v4.0
 
-* Status: Released
 * Release: https://github.com/frintjs/frint/releases/tag/v4.0.0
 
 Tasks:
@@ -18,7 +25,6 @@ Tasks:
 
 # v3.0
 
-* Status: released
 * Release: https://github.com/frintjs/frint/releases/tag/v3.0.0
 
 Tasks: 
@@ -27,7 +33,6 @@ Tasks:
 
 # v2.0
 
-* Status: released
 * Release: https://github.com/frintjs/frint/releases/tag/v2.0.0
 
 Tasks:
@@ -36,5 +41,4 @@ Tasks:
 
 # v1.0
 
-* Status: released
 * Release: https://github.com/frintjs/frint/releases/tag/v1.0.0
