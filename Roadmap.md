@@ -1,9 +1,15 @@
 ## Upcoming
 
-Packages under consideration:
+### Packages under consideration:
 
-* `frint-data-validation`: Validation support for `frint-data` models ([spec](https://github.com/frintjs/frint/issues/311))
+In the monorepo:
+
+* `frint-data-validation`: Validation support for `frint-data` models ([see proposal](https://github.com/frintjs/frint/issues/311))
+
+Outside of the monorepo:
+
 * `frint-intl`: for localization needs
+* `frint-experiments`: for A/B testing and running experiments ([see proposal](https://github.com/frintjs/frint/issues/360))
 
 ---
 
