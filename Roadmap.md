@@ -14,13 +14,22 @@ Outside of the monorepo:
 
 ---
 
-# v5.0
+# v6.0
 
-* Status: not released yet
+Status: not released yet
 
 Tasks:
 
-* [ ] Make `frint-data` collections immutable by default ([#361](https://github.com/frintjs/frint/pull/361))
+* [ ] Introduce React v16 features (see [#334](https://github.com/frintjs/frint/issues/334))
+* [ ] Drop support for React v15 and below
+
+# v5.0
+
+* Release: https://github.com/frintjs/frint/releases/tag/v5.0.0
+
+Tasks:
+
+* [x] Make `frint-data` collections immutable by default ([#361](https://github.com/frintjs/frint/pull/361))
 
 # v4.0
 
