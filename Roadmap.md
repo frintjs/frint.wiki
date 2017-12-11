@@ -8,7 +8,7 @@ In the monorepo:
 
 Outside of the monorepo:
 
-* `frint-intl`: for localization needs
+* `frint-intl`: for localization needs ([see proposal](https://github.com/frintjs/frint/issues/385))
 * `frint-experiments`: for A/B testing and running experiments ([see proposal](https://github.com/frintjs/frint/issues/360))
 * `frint-devtools`: Chrome DevTools for debugging FrintJS apps ([see proposal](https://github.com/frintjs/frint/issues/374))
 
